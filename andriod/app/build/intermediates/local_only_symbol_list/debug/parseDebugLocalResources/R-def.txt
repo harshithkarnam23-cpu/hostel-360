@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color cardBackground
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+color statusAvailable
+color statusOccupied
+color surfaceBackground
+color textPrimary
+color textSecondary
+id bottomNav
+id btnAction
+id fabAdd
+id nav_notices
+id nav_residents
+id nav_rooms
+id recyclerView
+id toolbar
+id tvStatus
+id tvSubtitle
+id tvTitle
+layout activity_main
+layout item_hostel_card
+menu bottom_nav_menu
+string add_entry
+string app_name
+string nav_notices
+string nav_residents
+string nav_rooms
+style Theme.Hostel360

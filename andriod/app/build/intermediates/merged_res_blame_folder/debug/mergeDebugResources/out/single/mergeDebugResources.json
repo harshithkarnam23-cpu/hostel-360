@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.hostel360.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.hostel360.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hostel360.app-debug-32:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.hostel360.app-main-34:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.hostel360.app-debug-32:/layout_item_hostel_card.xml.flat",
+        "source": "com.hostel360.app-main-34:/layout/item_hostel_card.xml"
+    }
+]

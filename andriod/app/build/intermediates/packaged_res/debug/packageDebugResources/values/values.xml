@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="statusAvailable">#4CAF50</color>
+    <color name="statusOccupied">#F44336</color>
+    <color name="surfaceBackground">#FAFAFA</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <string name="add_entry">Add Entry</string>
+    <string name="app_name">Hostel 360</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_residents">Residents</string>
+    <string name="nav_rooms">Rooms</string>
+    <style name="Theme.Hostel360" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:windowBackground">@color/surfaceBackground</item>
+    </style>
+</resources>
